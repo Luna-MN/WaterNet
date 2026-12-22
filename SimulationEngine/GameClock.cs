@@ -3,53 +3,53 @@ using System;
 
 public partial class GameClock : Node
 {
-    // how many seconds per game day
+    /// <summary>The number of real seconds in a game day at normal speed.</summary>
     [Export]
     public double RealSecondsPerGameDay = 30;
 
-    // in game minutes per tick
+    /// <summary>The number of game minutes per tick.</summary>
     [Export]
     public double TickMinutes = 5;
     
-    // game speed
+    /// <summary>The clock speed multiplier, where 1 is normal speed.</summary>
     [Export]
     public double Speed = 1;
     
-    // if the clock is paused
+    /// <summary>Gets whether the clock is paused.</summary>
     public bool IsPaused { get; private set; }
 
-    // simulated game seconds
+    /// <summary>Gets the total game seconds elapsed through completed ticks.</summary>
     public double ElapsedGameSeconds { get; private set; }
     
-    // how many seconds per game day
+    /// <summary>The number of game seconds in a day.</summary>
     public const double SecondsPerDay = 86400;
 
-    // game seconds since the game started
+    /// <summary>Game seconds accumulated toward the next tick.</summary>
     private double accumulatedSeconds;
 
-    // event that happens when the game clock ticks
+    /// <summary>Raised on each tick with the number of game seconds advanced.</summary>
     public event Action<double> OnTick;
-    // event that happens when a new game day starts
+    /// <summary>Raised when the day changes, passing the new day number.</summary>
     public event Action<int> OnNewDay;
 
-    // The current in game day
+    /// <summary>Gets the current game day, starting at 1.</summary>
     public int Day =>
         (int)(ElapsedGameSeconds / SecondsPerDay) + 1;
 
-    // The current hour of the in game day
+    /// <summary>Gets the current game hour, from 0 to 23.</summary>
     public int Hour =>
         (int)(ElapsedGameSeconds / 3600) % 24;
     
-    // The current minute of the in game day
+    /// <summary>Gets the minute of the current game hour, from 0 to 59.</summary>
     public int Minute =>
         (int)(ElapsedGameSeconds / 60) % 60;
-    // 24 hour formatted time
+    /// <summary>Gets the game day and time in 24-hour format.</summary>
     public string FormattedTime24 =>
         $"Day {Day} | {Hour:00}:{Minute:00}";
-    // 12 hour formatted time
+    /// <summary>Gets the game day and time with an AM or PM indicator.</summary>
     public string FormatterTime12 =>
         $"Day {Day} | {Hour % 12:00}:{Minute:00} {(Hour < 12 ? "AM" : "PM")}";
-    // how many ticks per second
+    /// <summary>Gets the number of ticks per real second at the current speed, or zero when paused.</summary>
     public double TicksPerSecond =>
         IsPaused ? 0 :
             (SecondsPerDay / RealSecondsPerGameDay)

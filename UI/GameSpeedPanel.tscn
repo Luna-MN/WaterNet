@@ -1,15 +1,20 @@
 [gd_scene format=3 uid="uid://32tx7g8yxlxs"]
 
-[ext_resource type="Theme" uid="uid://cqde0obydh40r" path="res://UI/UItheme.tres" id="1_4ki0l"]
+[ext_resource type="Theme" uid="uid://d28normbm82w0" path="res://UI/UITheme.tres" id="1_x8d4b"]
 [ext_resource type="PackedScene" uid="uid://bafannti8gbys" path="res://UI/SpeedButton.tscn" id="2_x8d4b"]
 
 [node name="GameSpeedPanel" type="Panel" unique_id=2094297581]
-custom_minimum_size = Vector2(140, 45)
+custom_minimum_size = Vector2(155.015, 45)
 anchors_preset = 1
 anchor_left = 1.0
 anchor_right = 1.0
+offset_left = -168.65002
+offset_top = 14.42
+offset_right = -13.634888
+offset_bottom = 59.42
 grow_horizontal = 0
-theme = ExtResource("1_4ki0l")
+offset_transform_position = Vector2(-41.285, 34.28)
+theme = ExtResource("1_x8d4b")
 
 [node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=1044342043]
 layout_mode = 1

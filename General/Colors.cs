@@ -18,6 +18,15 @@ public static class Colors
     public static readonly Color Tree1 = new Color("#808080");
     public static readonly Color Tree2 = new Color("#879D78");
     public static readonly Color Tree3 = new Color("#A1B18F");
+    //UI
+    public static readonly Color UIText = new Color("#131B3A");
+    public static readonly Color UIDark = new Color("#45505E");
+    public static readonly Color UIMuted = new Color("#6C717F");
+    public static readonly Color UIPanel = new Color("#ECEAEB");
+    public static readonly Color UICard = new Color("#F3F1F0");
+    public static readonly Color UIRecessed = new Color("#D4D3D5");
+    public static readonly Color UIAccent = new Color("#5E85A5");
+    public static readonly Color UIWhite = new Color("#FFFFFF");
     public static Color GetColor(PickColor p)
     {
         switch (p)
@@ -51,6 +60,17 @@ public static class Colors
         Lake,
         HillShade
     }           
+    public enum UIColor
+    {
+        Text,
+        Dark,
+        Muted,
+        Panel,
+        Card,
+        Recessed,
+        Accent,
+        White
+    }
     public static Color GetTerrainColor(TerrainType type)
     {
         return type switch
@@ -62,6 +82,22 @@ public static class Colors
             TerrainType.Lake => TerrainWater,
             TerrainType.HillShade => HillShadow,
 
+            _ => Godot.Colors.Black
+        };
+    }
+
+    public static Color GetUIColor(UIColor type)
+    {
+        return type switch
+        {
+            UIColor.Text => UIText,
+            UIColor.Dark => UIDark,
+            UIColor.Muted => UIMuted,
+            UIColor.Panel => UIPanel,
+            UIColor.Card => UICard,
+            UIColor.Recessed => UIRecessed,
+            UIColor.Accent => UIAccent,
+            UIColor.White => UIWhite,
             _ => Godot.Colors.Black
         };
     }

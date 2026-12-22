@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://bq4b5vecrbsv7"]
+
+[ext_resource type="Script" uid="uid://34i6sk6dui7x" path="res://Dev/Info.cs" id="1_hm2iv"]
+
+[node name="Info" type="Control" unique_id=1267618485 node_paths=PackedStringArray("Label")]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_hm2iv")
+Label = NodePath("Label")
+
+[node name="Label" type="RichTextLabel" parent="." unique_id=1554538144]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+scroll_active = false
+vertical_alignment = 2

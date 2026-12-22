@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://b1jfgxb2ttt7h"]
+
+[ext_resource type="PackedScene" uid="uid://c8xlrnqvugrha" path="res://Generation/TerrainGen.tscn" id="1_3tbxw"]
+[ext_resource type="Script" uid="uid://u0tn34jt3dp5" path="res://MainGame.cs" id="1_bqqt8"]
+[ext_resource type="PackedScene" uid="uid://bq4b5vecrbsv7" path="res://Dev/info.tscn" id="2_e3m3f"]
+[ext_resource type="PackedScene" uid="uid://dww4bim6u8lyi" path="res://SimulationEngine/GameClock.tscn" id="3_ws5ob"]
+[ext_resource type="PackedScene" uid="uid://32tx7g8yxlxs" path="res://UI/GameSpeedPanel.tscn" id="4_8qpgq"]
+[ext_resource type="PackedScene" uid="uid://dr5k510vxejdk" path="res://SimulationEngine/SimulationEngine.tscn" id="6_pv6b4"]
+
+[node name="MainGame" type="Node2D" unique_id=1073395482 node_paths=PackedStringArray("GameClock", "SimulationEngine")]
+script = ExtResource("1_bqqt8")
+GameClock = NodePath("GameClock")
+SimulationEngine = NodePath("SimulationEngine")
+
+[node name="Node2D" parent="." unique_id=122406082 instance=ExtResource("1_3tbxw")]
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=203001065]
+
+[node name="Info" parent="CanvasLayer" unique_id=1267618485 instance=ExtResource("2_e3m3f")]
+unique_name_in_owner = true
+
+[node name="GameSpeedPanel" parent="CanvasLayer" unique_id=2094297581 instance=ExtResource("4_8qpgq")]
+
+[node name="GameClock" parent="." unique_id=2050342864 instance=ExtResource("3_ws5ob")]
+unique_name_in_owner = true
+
+[node name="SimulationEngine" parent="." unique_id=37569243 instance=ExtResource("6_pv6b4")]

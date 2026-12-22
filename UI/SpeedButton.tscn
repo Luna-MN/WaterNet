@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://bafannti8gbys"]
+
+[ext_resource type="Script" uid="uid://y453urcueet2" path="res://UI/SpeedButton.cs" id="1_0cjub"]
+
+[node name="Speed" type="Button" unique_id=517764820]
+custom_minimum_size = Vector2(40, 35)
+size_flags_horizontal = 4
+size_flags_vertical = 4
+text = "X1"
+script = ExtResource("1_0cjub")

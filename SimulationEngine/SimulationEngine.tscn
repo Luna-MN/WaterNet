@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://dr5k510vxejdk"]
+
+[ext_resource type="Script" uid="uid://cl6gt6l4sy7mj" path="res://SimulationEngine/SimulationEngine.cs" id="1_vyyvu"]
+
+[node name="SimulationEngine" type="Node" unique_id=37569243]
+script = ExtResource("1_vyyvu")

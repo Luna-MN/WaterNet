@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://cgcnduq80154s"]
+
+[ext_resource type="Script" uid="uid://cxnioxaosse78" path="res://Generation/TerrainArea.cs" id="1_mi7q8"]
+[ext_resource type="Shader" uid="uid://u27am6itu6x3" path="res://Generation/WoodlandGradient.gdshader" id="2_822li"]
+
+[node name="TerrainArea" type="Node2D" unique_id=338088878]
+script = ExtResource("1_mi7q8")
+WoodlandShader = ExtResource("2_822li")
+
+[node name="Shape" type="Polygon2D" parent="." unique_id=774236205]
+color = Color(0.83137256, 0.8235294, 0.7058824, 1)
+antialiased = true
+
+[node name="Shading" type="Polygon2D" parent="." unique_id=1004274639]
+visible = false
+color = Color(0.5294118, 0.6156863, 0.47058824, 1)
+
+[node name="Decorations" type="Node2D" parent="." unique_id=99807189]

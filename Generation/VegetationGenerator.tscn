@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://dw01s0vcpbbot"]
+
+[ext_resource type="Script" uid="uid://b05sx5ho8q51q" path="res://Generation/VegetationGenerator.cs" id="1_trh3e"]
+[ext_resource type="PackedScene" uid="uid://d0y5adib4guvo" path="res://Generation/tree.tscn" id="2_vce5b"]
+
+[node name="VegetationGenerator" type="Node2D" unique_id=1171467606]
+y_sort_enabled = true
+script = ExtResource("1_trh3e")
+TreeScene = ExtResource("2_vce5b")
+ClusterRadius = 30.0
+MinTreeSpacing = 20.0
+RiverBuffer = 20.0

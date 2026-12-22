@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://bt2vj8eidgelx"]
+
+[ext_resource type="Script" uid="uid://buqj03slr4q2y" path="res://Generation/River.cs" id="1_gqjxk"]
+
+[node name="River" type="Line2D" unique_id=1016210043]
+script = ExtResource("1_gqjxk")
+RiverWidth = 50.0

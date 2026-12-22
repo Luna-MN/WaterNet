@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://d0y5adib4guvo"]
+
+[ext_resource type="Texture2D" uid="uid://xvnlv58jiksl" path="res://Generation/Tree.svg" id="1_brfkd"]
+
+[node name="Tree" type="Node2D" unique_id=849519415]
+y_sort_enabled = true
+
+[node name="Tree" type="Sprite2D" parent="." unique_id=1236398763]
+position = Vector2(0, -16)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("1_brfkd")

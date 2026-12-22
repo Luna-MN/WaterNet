@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://dww4bim6u8lyi"]
+
+[ext_resource type="Script" uid="uid://8srh1saaq0eh" path="res://SimulationEngine/GameClock.cs" id="1_ufsfl"]
+
+[node name="GameClock" type="Node" unique_id=2050342864]
+script = ExtResource("1_ufsfl")

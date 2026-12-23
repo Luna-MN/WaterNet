@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://bp5tt25xinhwn"]
+
+[ext_resource type="Script" uid="uid://dsppl4gqnk1y2" path="res://Infurstructure/Abstraction.cs" id="1_ogqbr"]
+
+[node name="Abstraction" type="Node2D" unique_id=1511218056]
+script = ExtResource("1_ogqbr")

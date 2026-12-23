@@ -3,16 +3,9 @@
   <component name="MaterialThemeProjectNewConfig">
     <option name="metadata">
       <MTProjectMetadataState>
-        <option name="applicationFrameMigrated" value="true" />
-        <option name="userId" value="5e84aa50:1a1da74e999:-7fff" />
-      </MTProjectMetadataState>
-    </option>
-  </component>
-  <component name="MaterialThemeProjectNewConfig">
-    <option name="metadata">
-      <MTProjectMetadataState>
-        <option name="applicationFrameMigrated" value="true" />
-        <option name="userId" value="5e84aa50:1a1da74e999:-7fff" />
+        <option name="migrated" value="true" />
+        <option name="pristineConfig" value="false" />
+        <option name="userId" value="-a4cc306:198cdd0d8c0:-7ff6" />
       </MTProjectMetadataState>
     </option>
   </component>

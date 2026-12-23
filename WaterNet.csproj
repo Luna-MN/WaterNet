@@ -4,4 +4,8 @@
     <TargetFramework Condition=" '$(GodotTargetPlatform)' == 'android' ">net9.0</TargetFramework>
     <EnableDynamicLoading>true</EnableDynamicLoading>
   </PropertyGroup>
+  <ItemGroup>
+    <Content Include="Infurstructure\Abstraction.cs.uid" />
+    <Content Include="Infurstructure\Abstraction.tscn" />
+  </ItemGroup>
 </Project>

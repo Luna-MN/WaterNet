@@ -11,7 +11,9 @@ public partial class WaterNode : Node2D
     /// <summary> Pressure measured in mAOD </summary>
     public float InputPressure;
     /// <summary> Input Water Color </summary>
+    [Export]
     public Colors.PickColor InputWaterColor;
+    
     /// <summary> Output node </summary>
     public WaterNode Output;
     /// <summary> Flow measured in Ml/d </summary>
@@ -19,5 +21,6 @@ public partial class WaterNode : Node2D
     /// <summary> Pressure measured in mAOD </summary>
     public float OutputPressure;
     /// <summary>Output Water Color</summary>
+    [Export]
     public Colors.PickColor OutputWaterColor;
 }

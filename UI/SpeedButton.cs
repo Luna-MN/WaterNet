@@ -4,10 +4,23 @@ using System;
 public partial class SpeedButton : Button
 {
     [Export]
-    public int Speed = 1;
-    
+    public double Speed = 1;
+
+    private GameClock _clock;
+
+    public override void _Ready()
+    {
+        ToggleMode = true;
+        _clock = GetNode<GameClock>("/root/MainGame/GameClock");
+    }
+
     public override void _Pressed()
     {
-        GetTree().Root.GetNode<GameClock>("MainGame/GameClock").SetSpeed(Speed);
+        _clock.SetSpeed(Speed);
+    }
+
+    public override void _Process(double delta)
+    {
+        SetPressedNoSignal(_clock.Speed == Speed);
     }
 }

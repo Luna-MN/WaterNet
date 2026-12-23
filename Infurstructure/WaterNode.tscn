@@ -1,3 +1,6 @@
 [gd_scene format=3 uid="uid://dcw1ngjnjlvs1"]
 
+[ext_resource type="Script" uid="uid://dc77es5w68qy6" path="res://Infurstructure/WaterNode.cs" id="1_wb2bl"]
+
 [node name="WaterNode" type="Node2D" unique_id=327084590]
+script = ExtResource("1_wb2bl")

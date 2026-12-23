@@ -4,7 +4,7 @@
 [ext_resource type="Theme" uid="uid://d28normbm82w0" path="res://UI/UITheme.tres" id="1_4v2fm"]
 
 [node name="Speed" type="Button" unique_id=517764820]
-custom_minimum_size = Vector2(40, 35)
+custom_minimum_size = Vector2(45, 41)
 size_flags_horizontal = 4
 size_flags_vertical = 4
 theme = ExtResource("1_4v2fm")

@@ -16,7 +16,7 @@ public partial class PipeLine : Line2D
     {
         if (pickColor != Colors.PickColor.None && Name == "Fill")
         {
-            DefaultColor = Colors.GetColor(pipe.color);
+            DefaultColor = Colors.GetColor(pipe.InputWaterColor);
         }
 
         if (pipe != null && pipe.points != null)

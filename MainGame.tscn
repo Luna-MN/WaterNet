@@ -6,6 +6,9 @@
 [ext_resource type="PackedScene" uid="uid://dww4bim6u8lyi" path="res://SimulationEngine/GameClock.tscn" id="3_ws5ob"]
 [ext_resource type="PackedScene" uid="uid://32tx7g8yxlxs" path="res://UI/GameSpeedPanel.tscn" id="4_8qpgq"]
 [ext_resource type="PackedScene" uid="uid://dr5k510vxejdk" path="res://SimulationEngine/SimulationEngine.tscn" id="6_pv6b4"]
+[ext_resource type="PackedScene" uid="uid://bp5tt25xinhwn" path="res://Infurstructure/Abstraction.tscn" id="7_8dnxm"]
+[ext_resource type="PackedScene" uid="uid://bpjefgy8rlaip" path="res://Infurstructure/pipe.tscn" id="7_x5ji8"]
+[ext_resource type="PackedScene" uid="uid://b6jpuxna0d4ba" path="res://Infurstructure/reservoir.tscn" id="9_o8l48"]
 
 [node name="MainGame" type="Node2D" unique_id=1073395482 node_paths=PackedStringArray("GameClock", "SimulationEngine")]
 script = ExtResource("1_bqqt8")
@@ -25,3 +28,20 @@ unique_name_in_owner = true
 unique_name_in_owner = true
 
 [node name="SimulationEngine" parent="." unique_id=37569243 instance=ExtResource("6_pv6b4")]
+unique_name_in_owner = true
+
+[node name="Pipe" parent="." unique_id=6281875 node_paths=PackedStringArray("Input", "Output") instance=ExtResource("7_x5ji8")]
+points = PackedVector2Array(230, 313, 356, 313)
+Input = NodePath("../Abstraction")
+InputWaterColor = 1
+Output = NodePath("../Reservoir")
+
+[node name="Abstraction" parent="." unique_id=1511218056 node_paths=PackedStringArray("Output") instance=ExtResource("7_8dnxm")]
+position = Vector2(230, 313)
+StoredWater = 1000.0
+Output = NodePath("../Pipe")
+OutputFlow = 1.0
+
+[node name="Reservoir" parent="." unique_id=2092269279 node_paths=PackedStringArray("Input") instance=ExtResource("9_o8l48")]
+position = Vector2(356, 313)
+Input = NodePath("../Pipe")

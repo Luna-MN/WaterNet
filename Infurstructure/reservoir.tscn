@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://b6jpuxna0d4ba"]
+
+[ext_resource type="Script" uid="uid://v8wabsxwfcir" path="res://Infurstructure/Reservoir.cs" id="1_6fnee"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_6fnee"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_0dtpf"]
+size = Vector3(1, 16.955, 1)
+
+[node name="Reservoir" type="Node2D" unique_id=2092269279]
+script = ExtResource("1_6fnee")
+MaxCapacity = 100.0
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="." unique_id=47459056]
+modulate = Color(0.3254902, 0.54509807, 0.27450982, 1)
+scale = Vector2(40, 40)
+mesh = SubResource("BoxMesh_6fnee")
+
+[node name="Input" type="MeshInstance2D" parent="." unique_id=658477321]
+position = Vector2(-20, 0)
+mesh = SubResource("BoxMesh_0dtpf")

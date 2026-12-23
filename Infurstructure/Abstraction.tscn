@@ -2,5 +2,19 @@
 
 [ext_resource type="Script" uid="uid://dsppl4gqnk1y2" path="res://Infurstructure/Abstraction.cs" id="1_ogqbr"]
 
+[sub_resource type="BoxMesh" id="BoxMesh_ogqbr"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_83nsy"]
+size = Vector3(1, 16.955, 1)
+
 [node name="Abstraction" type="Node2D" unique_id=1511218056]
 script = ExtResource("1_ogqbr")
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="." unique_id=372097653]
+modulate = Color(0.3254902, 0.54509807, 0.27450982, 1)
+scale = Vector2(40, 40)
+mesh = SubResource("BoxMesh_ogqbr")
+
+[node name="Output" type="MeshInstance2D" parent="." unique_id=797854775]
+position = Vector2(20, 0)
+mesh = SubResource("BoxMesh_83nsy")

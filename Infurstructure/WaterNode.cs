@@ -11,6 +11,7 @@ public partial class WaterNode : Node2D
     /// <summary> Flow measured in Ml/d </summary>
     [Export]
     public float InputFlow;
+    public Vector2 InputPosition;
     public float InputFlowPerTick;
     /// <summary> Pressure measured in mAOD </summary>
     [Export]
@@ -25,6 +26,7 @@ public partial class WaterNode : Node2D
     /// <summary> Flow measured in Ml/d </summary>
     [Export]
     public float OutputFlow;
+    public Vector2 OutputPosition;
     public float OutputFlowPerTick;
     /// <summary> Pressure measured in mAOD </summary>
     [Export]
@@ -33,7 +35,7 @@ public partial class WaterNode : Node2D
     [Export]
     public Colors.PickColor OutputWaterColor;
 
-    public void OnTick(double tickSeconds)
+    public virtual void OnTick(double tickSeconds)
     {
         OutputFlowPerTick = (float)(OutputFlow * tickSeconds / GameClock.SecondsPerDay);
         InputFlowPerTick = (float)(InputFlow * tickSeconds / GameClock.SecondsPerDay);
